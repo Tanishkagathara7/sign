@@ -402,7 +402,7 @@ const AuthPage = ({ onLogin, onSignup, darkMode, toggleDarkMode }) => {
 
             {/* Remember Me checkbox - Sign In only */}
             {!isSignUp && (
-              <div className="flex items-center space-x-2 animate-slideInLeft" style={{ animationDelay: '0.2s' }}>
+              <div className="checkbox-wrapper flex items-center space-x-2 animate-slideInLeft" style={{ animationDelay: '0.2s' }}>
                 <Checkbox
                   id="rememberMe"
                   checked={rememberMe}
@@ -416,7 +416,7 @@ const AuthPage = ({ onLogin, onSignup, darkMode, toggleDarkMode }) => {
 
             {/* Terms checkbox - Sign Up only */}
             {isSignUp && (
-              <div className="flex items-center space-x-2 animate-slideInLeft" style={{ animationDelay: '0.6s' }}>
+              <div className="checkbox-wrapper flex items-center space-x-2 animate-slideInLeft" style={{ animationDelay: '0.6s' }}>
                 <Checkbox
                   id="acceptTerms"
                   checked={acceptTerms}
