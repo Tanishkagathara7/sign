@@ -366,7 +366,7 @@ const AuthPage = ({ onLogin, onSignup, darkMode, toggleDarkMode }) => {
               <>
                 <div className="space-y-3 animate-slideInLeft" style={{ animationDelay: '0.4s' }}>
                   <Label>Gender (Optional)</Label>
-                  <RadioGroup value={formData.gender} onValueChange={handleGenderChange} className="flex space-x-6">
+                  <RadioGroup value={formData.gender} onValueChange={handleGenderChange} className="radio-wrapper flex space-x-6">
                     <div className="flex items-center space-x-2">
                       <RadioGroupItem value="male" id="male" />
                       <Label htmlFor="male" className="text-sm">Male</Label>
