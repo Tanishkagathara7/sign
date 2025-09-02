@@ -37,12 +37,37 @@ body {
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.3);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  position: relative;
 }
 
 .dark .glass-card {
   background: rgba(30, 41, 59, 0.7);
   border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Ensure interactive elements work properly */
+.glass-card input,
+.glass-card button,
+.glass-card label,
+.glass-card [role="button"],
+.glass-card [role="checkbox"],
+.glass-card [role="radio"],
+.glass-card a,
+.glass-card select,
+.glass-card textarea {
+  position: relative;
+  z-index: 10;
+}
+
+/* Specifically fix checkbox and radio interactions */
+.glass-card input[type="checkbox"],
+.glass-card input[type="radio"],
+.glass-card .checkbox-wrapper,
+.glass-card .radio-wrapper {
+  position: relative;
+  z-index: 20;
+  pointer-events: auto;
 }
 
 /* Custom animations */
